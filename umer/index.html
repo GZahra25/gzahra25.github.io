@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Umer Akram, CAPM-certified project coordinator in Vancouver, BC. Five years across digital financial services and Canadian retail.">
+<meta property="og:title" content="Umer Akram | Project Coordination, PMO">
+<meta property="og:description" content="CAPM-certified project coordinator in Vancouver, BC. 500+ issues closed monthly, A+ capstone, five years in fintech and retail operations.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:type" content="website">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="apple-touch-icon.png">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Umer Akram Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: cinematic split. A giant "Umer" sits far back, gold dust floats in three depths in front of it,
+   the intro and credentials hold the left, and the arched portrait stands on the base line at the right.
+   On phones it stacks portrait, copy, credentials.
+   One deliberate light look, ivory and navy; every colour is set here. */
+:root {
+  --bg: #f3eee4;  --bg-deep: #e6dccb;  --fg: #0e2240;  --fg-dim: #4c5872;
+  --accent: #9c763b;  --accent-soft: rgba(156, 118, 59, .20);  --ghost: rgba(14, 34, 64, .07);
+  --dust: 156, 118, 59;  --rule: rgba(14, 34, 64, .14);
+  --display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --body: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { min-height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color .5s, color .5s;
+}
+
+.hero {
+  position: relative; overflow: hidden;
+  min-height: min(100svh, 940px);
+  background: radial-gradient(110% 80% at 50% 30%, var(--bg) 45%, var(--bg-deep) 100%);
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-areas: "copy stage" "creds stage";
+  grid-template-rows: 1fr auto;
+  align-items: end;
+  column-gap: clamp(24px, 4vw, 72px);
+  gap: clamp(20px, 3vw, 48px);
+  padding-block: clamp(72px, 12vh, 120px) 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  border-bottom: 1px solid var(--rule);
+}
+/* depth layers: furthest first */
+.bigname {
+  position: absolute; left: 50%; top: clamp(40px, 7vh, 80px); margin: 0;
+  font-family: var(--display); font-style: italic; font-weight: 500;
+  font-size: clamp(150px, 31vw, 500px); line-height: .8; letter-spacing: -.02em;
+  color: var(--ghost); white-space: nowrap; pointer-events: none; user-select: none;
+  transform: translate3d(calc(-50% + var(--px, 0px)), var(--py, 0px), 0);
+  animation: rise 1.6s cubic-bezier(.2, .7, .2, 1) both;
+}
+#dust { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.beam {
+  position: absolute; left: 72%; top: 0; width: min(70vw, 760px); height: 100%; translate: -50% 0;
+  background: radial-gradient(40% 70% at 50% 0%, var(--accent-soft), transparent 75%);
+  pointer-events: none; mix-blend-mode: normal;
+}
+@keyframes rise { from { opacity: 0; transform: translate3d(-50%, 40px, 0); } }
+
+.copy, .creds-wrap { position: relative; z-index: 3; min-width: 0; padding-bottom: clamp(28px, 6vh, 64px); }
+.copy { grid-area: copy; display: flex; flex-direction: column; gap: 20px; max-width: 560px; justify-self: start; align-self: end; padding-left: clamp(0px, 3vw, 48px); padding-bottom: 32px; }
+.eyebrow {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--accent); display: flex; flex-wrap: wrap; gap: 6px 14px;
+}
+.eyebrow span:not(:last-child)::after { content: "/"; color: var(--fg-dim); margin-left: 14px; }
+h1 {
+  font-family: var(--display); font-weight: 400; margin: 0;
+  font-size: clamp(48px, 6.2vw, 96px); line-height: .92; letter-spacing: -.01em; text-wrap: balance;
+}
+h1 em { font-style: italic; color: var(--accent); }
+.lede { margin: 0; max-width: 34ch; font-size: clamp(16px, 1.25vw, 18px); color: var(--fg-dim); }
+.lede strong { color: var(--fg); font-weight: 500; }
+.creds-wrap { grid-area: creds; justify-self: stretch; padding-left: clamp(0px, 3vw, 48px); max-width: 620px; }
+.creds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.cred { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--rule); padding-top: 10px; min-width: 0; }
+.cred b { font-family: var(--display); font-weight: 500; font-size: clamp(30px, 2.6vw, 40px); line-height: 1.05; color: var(--fg); font-variant-numeric: tabular-nums; }
+.cred small { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-dim); }
+
+.stage { grid-area: stage; position: relative; z-index: 2; min-width: 0; display: flex; justify-content: flex-end; padding-right: clamp(0px, 4vw, 72px); }
+.arch { position: relative; width: clamp(260px, 26vw, 390px); max-width: 100%; }
+.arch::after {
+  content: ""; position: absolute; inset: -14px -14px 0; pointer-events: none;
+  border: 1px solid var(--accent); border-bottom: 0;
+  border-radius: 999px 999px 0 0 / 280px 280px 0 0;
+  animation: draw 1.8s .3s cubic-bezier(.6, 0, .2, 1) both;
+}
+@keyframes draw { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+.portrait {
+  position: relative; width: 100%; aspect-ratio: 5 / 6; max-width: 100%; overflow: hidden;
+  border-radius: 999px 999px 0 0 / 266px 266px 0 0;
+  background: #1c1c1c; /* the portrait's own studio backdrop */
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .55);
+}
+.rig { position: absolute; inset: 0; }
+.breath { position: absolute; inset: 0; animation: breathe 5.2s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes breathe { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.0035); } }
+.f {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%;
+  opacity: 0; transition: opacity .42s cubic-bezier(.4, 0, .2, 1); user-select: none; -webkit-user-drag: none;
+}
+.f.on { opacity: 1; }
+.f.blink { transition: opacity .09s ease-in; }
+.f.blink.on { transition-duration: .07s; }
+.hint {
+  position: absolute; left: 50%; top: -42px; transform: translateX(-50%); z-index: 2;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--fg-dim); white-space: nowrap; transition: opacity .6s; pointer-events: none;
+}
+.hint.gone { opacity: 0; }
+/* the halo is only the moving gold light behind the frame */
+.halo {
+  position: absolute; left: 50%; top: -6%; width: 130%; aspect-ratio: 1; translate: -50% 0;
+  border-radius: 50%; background: radial-gradient(closest-side, var(--accent-soft), transparent 70%);
+  pointer-events: none; transform: translate3d(var(--hx, 0px), 0, 0);
+  transition: transform .9s cubic-bezier(.2, .7, .2, 1);
+}
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: none; grid-template-rows: none; gap: 0; padding-block: 84px 0; align-items: start; }
+  .copy, .creds-wrap, .stage { grid-area: auto; }
+  .stage { justify-content: center; padding-right: 0; }
+  .beam { left: 50%; width: min(90vw, 900px); }
+  h1 { font-size: clamp(44px, 12vw, 60px); }
+  .bigname { top: 64px; font-size: 40vw; }
+  .stage { order: 1; padding-top: 12vw; }
+  .arch { width: min(calc(100% - 28px), 285px); }
+  .copy { order: 2; padding: 28px 0 8px; max-width: none; }
+  .creds-wrap { order: 3; justify-self: stretch; padding: 8px 0 32px; }
+  .creds { gap: 16px; }
+  .cred b { font-size: 26px; }
+  .cred small { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .breath, .bigname, .arch::after { animation: none; }
+  .f, .halo, body { transition: none; }
+}
+
+/* Impact: a results board in the hero's ivory and navy. Fine navy rules, figures set large in the display face,
+   a gold source line under each so every number says where it came from. */
+.impact {
+  max-width: 1240px; margin: 0 auto;
+  padding-block: clamp(72px, 11vh, 128px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: clamp(36px, 5vw, 56px);
+}
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; }
+.sec-head .eyebrow { grid-column: 1 / -1; }
+h2 {
+  font-family: var(--display); font-weight: 400; margin: 0;
+  font-size: clamp(40px, 5vw, 72px); line-height: .98; letter-spacing: -.005em; text-wrap: balance;
+}
+h2 em { font-style: italic; color: var(--accent); }
+.sec-head p { margin: 0; max-width: 46ch; color: var(--fg-dim); font-size: 17px; justify-self: end; }
+.board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--fg); }
+.stat {
+  display: flex; flex-direction: column; gap: 10px; min-width: 0;
+  padding: 28px 28px 32px 0; border-bottom: 1px solid var(--rule);
+}
+.stat + .stat { padding-left: 28px; }
+.stat:nth-child(3n + 1) { padding-left: 0; }
+.stat:not(:nth-child(3n)) { border-right: 1px solid var(--rule); }
+.fig {
+  font-family: var(--display); font-weight: 500; color: var(--fg);
+  font-size: clamp(56px, 6vw, 88px); line-height: .9; letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums lining-nums; white-space: nowrap;
+}
+.fig .approx { color: var(--accent); font-style: italic; margin-right: .04em; }
+.fig .unit { font-size: .5em; letter-spacing: 0; margin-left: .06em; color: var(--accent); }
+.stat h3 { margin: 0; font-family: var(--body); font-weight: 600; font-size: 17px; line-height: 1.35; color: var(--fg); text-wrap: balance; }
+.stat p { margin: 0; color: var(--fg-dim); font-size: 15px; line-height: 1.55; max-width: 36ch; }
+.src {
+  margin-top: auto; padding-top: 6px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+}
+.note { margin: 0; font-size: 13px; color: var(--fg-dim); }
+/* hover: the figure leans toward the cursor in 3D and a gold rule draws under it */
+.board { perspective: 1100px; }
+.fig { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-origin: 0 100%; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.stat::after { content: ""; display: block; height: 1px; width: 0; background: var(--accent); transition: width .6s cubic-bezier(.2, .7, .2, 1); order: 2; }
+.stat:hover::after { width: 64px; }
+.stat .fig { order: 0; } .stat h3, .stat p { order: 3; } .stat .src { order: 4; }
+@media (prefers-reduced-motion: reduce) { .fig, .stat::after { transition: none; } }
+@media (max-width: 900px) {
+  .sec-head { grid-template-columns: minmax(0, 1fr); }
+  .sec-head p { justify-self: start; }
+  .board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat, .stat + .stat { padding: 24px 18px 26px; }
+  .stat:nth-child(3n + 1) { padding-left: 18px; }
+  .stat:nth-child(odd) { padding-left: 0; }
+  .stat:not(:nth-child(3n)) { border-right: 0; }
+  .stat:nth-child(odd) { border-right: 1px solid var(--rule); }
+}
+@media (max-width: 560px) {
+  .board { grid-template-columns: minmax(0, 1fr); }
+  .stat, .stat + .stat, .stat:nth-child(odd) { padding: 22px 0 24px; border-right: 0; }
+}
+
+/* Experience: his career drawn the way a coordinator draws a plan, as a Gantt chart to scale
+   (Jan 2020 to Dec 2026), with milestone diamonds; the full role notes follow below it. */
+.exp {
+  max-width: 1240px; margin: 0 auto;
+  padding-block: clamp(56px, 9vh, 112px) clamp(72px, 11vh, 128px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px);
+  border-top: 1px solid var(--rule);
+}
+.gantt-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.gantt { min-width: 680px; display: grid; grid-template-columns: 190px minmax(0, 1fr); font-size: 13px; }
+.g-axis { grid-column: 2; display: grid; grid-template-columns: repeat(7, 1fr); border-bottom: 1px solid var(--fg); }
+.g-axis span { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; color: var(--fg-dim); padding: 0 0 8px 6px; border-left: 1px solid var(--rule); }
+.g-row { display: contents; }
+.g-label {
+  grid-column: 1; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule);
+  display: flex; flex-direction: column; justify-content: center; line-height: 1.3;
+}
+.g-label b { font-weight: 600; color: var(--fg); }
+.g-label small { color: var(--fg-dim); font-size: 12px; }
+.g-label .short { display: none; }
+@media (max-width: 760px) { .g-label .short { display: inline; } }
+.g-track {
+  grid-column: 2; position: relative; min-height: 54px; border-bottom: 1px solid var(--rule);
+  background-image: repeating-linear-gradient(to right, var(--rule) 0 1px, transparent 1px calc(100% / 7));
+}
+.g-bar {
+  position: absolute; top: 50%; height: 22px; translate: 0 -50%;
+  left: calc(var(--s) / 84 * 100%); width: calc((var(--e) - var(--s)) / 84 * 100%);
+  background: var(--fg); border-radius: 3px; cursor: pointer; border: 0; padding: 0;
+  box-shadow: 0 6px 14px -8px rgba(14, 34, 64, .6);
+  transition: background .3s, transform .4s cubic-bezier(.2, .7, .2, 1), box-shadow .4s;
+}
+.g-bar.soft { background: var(--fg-dim); }
+.g-bar.live { background: linear-gradient(90deg, var(--fg) 70%, rgba(14, 34, 64, .35)); }
+.g-row.on .g-bar, .g-bar:hover, .g-bar:focus-visible { background: var(--accent); transform: translateY(-2px); box-shadow: 0 10px 18px -8px rgba(156, 118, 59, .7); outline: none; }
+.g-ms {
+  position: absolute; top: 50%; width: 11px; height: 11px; left: calc(var(--m) / 84 * 100%);
+  translate: -50% -50%; rotate: 45deg; background: var(--bg); border: 2px solid var(--accent); pointer-events: none;
+}
+.g-today { position: absolute; top: -26px; bottom: 0; left: calc(82 / 84 * 100%); width: 0; border-left: 1px dashed var(--accent); pointer-events: none; }
+.g-today::before { content: "Today"; position: absolute; top: 0; right: 6px; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.g-key { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 12px; color: var(--fg-dim); padding-top: 12px; grid-column: 1 / -1; }
+.g-key i { display: inline-block; width: 9px; height: 9px; rotate: 45deg; border: 2px solid var(--accent); margin-right: 8px; vertical-align: 1px; }
+.g-key i.bar { rotate: 0deg; width: 18px; height: 8px; border: 0; background: var(--fg); border-radius: 2px; }
+
+.roles { display: flex; flex-direction: column; }
+.role {
+  display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 8px 32px;
+  padding: 28px 0; border-top: 1px solid var(--rule); transition: background .4s;
+  scroll-margin-top: 24px;
+}
+.role.on { background: linear-gradient(90deg, var(--accent-soft), transparent 60%); }
+.role-when { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; color: var(--accent); text-transform: uppercase; padding-top: 6px; }
+.role-when small { display: block; color: var(--fg-dim); letter-spacing: .06em; margin-top: 4px; }
+.role h3 { margin: 0; font-family: var(--display); font-weight: 500; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1; color: var(--fg); }
+.role h3 span { font-family: var(--body); font-size: 15px; font-weight: 500; color: var(--fg-dim); display: block; margin-top: 6px; letter-spacing: 0; }
+.role ul { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 72ch; }
+.role li { position: relative; padding-left: 20px; color: var(--fg-dim); font-size: 15.5px; line-height: 1.6; }
+.role li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 1px; background: var(--accent); }
+.role li strong { color: var(--fg); font-weight: 600; }
+.award { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.award::before { content: ""; width: 9px; height: 9px; rotate: 45deg; background: var(--accent); }
+@media (max-width: 760px) {
+  .role { grid-template-columns: minmax(0, 1fr); padding: 22px 0; }
+  .gantt { min-width: 0; grid-template-columns: 92px minmax(0, 1fr); }
+  .g-label { padding-right: 10px; }
+  .g-label b { font-size: 12px; }
+  .g-label small { display: none; }
+  .g-label .long { display: none; }
+  .g-track { min-height: 46px; }
+  .g-bar { height: 16px; }
+  .g-axis span { font-size: 9px; letter-spacing: .02em; padding-left: 3px; }
+  .g-axis span:nth-child(even) { color: transparent; }
+  .g-today::before { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .g-bar, .role { transition: none; } }
+
+/* Capstone: a project charter, laid out as the one-page document a sponsor signs. The charter sheet sits
+   in 3D and leans toward the cursor like paper on a desk; a gold A+ seal is pressed into its corner. */
+.cap {
+  position: relative;
+  background: var(--fg); color: var(--bg);
+  padding-block: clamp(72px, 11vh, 128px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.cap-in { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.cap .eyebrow { color: #d9bd86; }
+.cap .eyebrow span:not(:last-child)::after { color: rgba(243, 238, 228, .45); }
+.cap h2 { color: var(--bg); }
+.cap h2 em { color: #d9bd86; }
+.cap-copy { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+.cap-copy > p { margin: 0; max-width: 46ch; color: rgba(243, 238, 228, .78); font-size: 17px; }
+.streams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border-top: 1px solid rgba(243, 238, 228, .2); }
+.stream { padding: 18px 18px 18px 0; border-bottom: 1px solid rgba(243, 238, 228, .14); min-width: 0; }
+.stream:nth-child(odd) { border-right: 1px solid rgba(243, 238, 228, .14); }
+.stream:nth-child(even) { padding-left: 18px; }
+.stream h3 { margin: 0 0 6px; font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #d9bd86; }
+.stream p { margin: 0; font-size: 14.5px; line-height: 1.55; color: rgba(243, 238, 228, .82); }
+
+.desk { perspective: 1400px; min-width: 0; }
+.charter {
+  position: relative; background: var(--bg); color: var(--fg);
+  padding: clamp(24px, 3vw, 40px); border-radius: 4px;
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .65), 0 2px 0 rgba(0, 0, 0, .15);
+  transform: rotateX(var(--rx, 4deg)) rotateY(var(--ry, -6deg)) rotateZ(-1deg);
+  transform-style: preserve-3d; transition: transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+.charter header { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; border-bottom: 2px solid var(--fg); padding-bottom: 12px; }
+.charter header span { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-dim); }
+.charter h3 { margin: 18px 0 4px; font-family: var(--display); font-weight: 500; font-size: clamp(28px, 2.8vw, 40px); line-height: 1.05; padding-right: 96px; }
+.charter .sub { margin: 0 0 18px; color: var(--fg-dim); font-size: 14px; padding-right: 96px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
+.facts div { padding: 14px 0; border-top: 1px solid var(--rule); min-width: 0; }
+.facts div:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--rule); }
+.facts dt { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-dim); }
+.facts dd { margin: 4px 0 0; font-family: var(--display); font-weight: 500; font-size: clamp(30px, 3vw, 42px); line-height: 1; font-variant-numeric: tabular-nums lining-nums; }
+.facts dd small { font-family: var(--body); font-size: 13px; font-weight: 500; color: var(--fg-dim); margin-left: 4px; }
+.controls { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 13.5px; color: var(--fg-dim); }
+.controls b { color: var(--fg); font-weight: 600; }
+.seal {
+  position: absolute; top: clamp(78px, 7vw, 96px); right: clamp(20px, 2.6vw, 34px);
+  width: 86px; height: 86px; border-radius: 50%;
+  display: grid; place-items: center; text-align: center;
+  background: radial-gradient(circle at 35% 30%, #e7cf98, #b78d48 60%, #8c6a33);
+  color: #fff8e8; box-shadow: 0 6px 14px -4px rgba(120, 86, 30, .6), inset 0 0 0 4px rgba(255, 248, 232, .25);
+  transform: translateZ(18px) rotate(-10deg);
+}
+.seal b { display: block; font-family: var(--display); font-size: 34px; line-height: .9; font-weight: 500; }
+.seal small { display: block; font-family: var(--mono); font-size: 8.5px; letter-spacing: .14em; text-transform: uppercase; }
+@media (max-width: 900px) {
+  .cap-in { grid-template-columns: minmax(0, 1fr); }
+  .desk { order: -1; }
+  .charter { --rx: 0deg; --ry: 0deg; }
+}
+@media (max-width: 520px) {
+  .streams { grid-template-columns: minmax(0, 1fr); }
+  .stream, .stream:nth-child(even) { padding: 16px 0; border-right: 0; }
+  .seal { width: 70px; height: 70px; top: 78px; }
+  .seal b { font-size: 28px; }
+  .charter h3, .charter .sub { padding-right: 76px; }
+}
+@media (prefers-reduced-motion: reduce) { .charter { transition: none; } }
+
+/* Remaining sections share one frame: a ruled ivory band per section, navy contact band to close. */
+.band {
+  max-width: 1240px; margin: 0 auto;
+  padding-block: clamp(64px, 10vh, 112px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: clamp(28px, 4vw, 44px);
+  border-top: 1px solid var(--rule);
+}
+.cap + .band { border-top: 0; }
+.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--fg); }
+.skill { padding: 22px 24px 24px 0; border-bottom: 1px solid var(--rule); min-width: 0; transition: background .3s; }
+.skill:not(:nth-child(3n)) { border-right: 1px solid var(--rule); }
+.skill:not(:nth-child(3n + 1)) { padding-left: 24px; }
+.skill:hover { background: linear-gradient(180deg, var(--accent-soft), transparent); }
+.skill h3 { margin: 0 0 8px; font-family: var(--display); font-weight: 500; font-size: 26px; line-height: 1.1; }
+.skill p { margin: 0; color: var(--fg-dim); font-size: 15px; line-height: 1.6; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px; }
+.tools span {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+  padding: 8px 14px; border: 1px solid var(--rule); border-radius: 999px; color: var(--fg);
+  transition: border-color .3s, color .3s, transform .3s;
+}
+.tools span:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.creds-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 0; border-top: 1px solid var(--fg); }
+.ed { padding: 24px 24px 28px 0; border-bottom: 1px solid var(--rule); min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.ed + .ed { padding-left: 24px; border-left: 1px solid var(--rule); }
+.ed .when { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.ed h3 { margin: 0; font-family: var(--display); font-weight: 500; font-size: clamp(26px, 2.3vw, 32px); line-height: 1.1; }
+.ed p { margin: 0; color: var(--fg-dim); font-size: 15px; }
+.ed .big { font-family: var(--display); font-size: 44px; line-height: 1; color: var(--fg); font-variant-numeric: lining-nums; }
+.ed .big small { font-size: 16px; color: var(--fg-dim); font-family: var(--body); }
+.ed.capm { background: var(--fg); color: var(--bg); padding: 24px; border-bottom: 0; }
+.ed.capm h3 { color: var(--bg); }
+.ed.capm p { color: rgba(243, 238, 228, .78); }
+.ed.capm .when { color: #d9bd86; }
+.mentor { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 64px); align-items: start; }
+.mentor-figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--fg); }
+.mentor-figs div { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.mentor-figs div:nth-child(even) { padding-left: 20px; border-left: 1px solid var(--rule); }
+.mentor-figs b { display: block; font-family: var(--display); font-weight: 500; font-size: 48px; line-height: 1; }
+.mentor-figs small { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--fg-dim); }
+.mentor ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.mentor li { position: relative; padding-left: 20px; color: var(--fg-dim); font-size: 16px; line-height: 1.6; }
+.mentor li::before { content: ""; position: absolute; left: 0; top: .75em; width: 8px; height: 1px; background: var(--accent); }
+
+.contact { background: var(--fg); color: var(--bg); padding-block: clamp(72px, 11vh, 128px) 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.contact-in { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px); }
+.contact .eyebrow { color: #d9bd86; }
+.contact .eyebrow span:not(:last-child)::after { color: rgba(243, 238, 228, .45); }
+.contact h2 { color: var(--bg); font-size: clamp(48px, 7vw, 110px); }
+.contact h2 em { color: #d9bd86; }
+.lines { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid rgba(243, 238, 228, .25); }
+.line { padding: 20px 20px 22px 0; border-bottom: 1px solid rgba(243, 238, 228, .14); min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.line + .line { padding-left: 20px; border-left: 1px solid rgba(243, 238, 228, .14); }
+.line small { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #d9bd86; }
+.line .val { font-size: clamp(16px, 1.5vw, 20px); color: var(--bg); overflow-wrap: anywhere; user-select: all; }
+.line a.val { text-decoration: none; border-bottom: 1px solid rgba(243, 238, 228, .3); align-self: start; }
+.line a.val:hover { border-color: #d9bd86; }
+.copy-btn { align-self: start; font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; cursor: pointer;
+  color: var(--bg); background: transparent; border: 1px solid rgba(243, 238, 228, .3); border-radius: 999px; padding: 8px 12px; }
+.copy-btn:hover, .copy-btn:focus-visible { border-color: #d9bd86; color: #d9bd86; outline: none; }
+.cv { display: inline-flex; align-items: center; gap: 12px; align-self: start; text-decoration: none;
+  background: #d9bd86; color: var(--fg); font-weight: 600; padding: 16px 26px; border-radius: 999px;
+  transition: transform .3s, box-shadow .3s; box-shadow: 0 12px 30px -12px rgba(217, 189, 134, .6); }
+.cv:hover, .cv:focus-visible { transform: translateY(-3px); box-shadow: 0 18px 36px -12px rgba(217, 189, 134, .75); outline: none; }
+.cv span { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .7; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(243, 238, 228, .14);
+  font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: rgba(243, 238, 228, .55); }
+@media (max-width: 900px) {
+  .skills, .creds-grid, .lines { grid-template-columns: minmax(0, 1fr); }
+  .skill, .skill:not(:nth-child(3n + 1)), .ed, .ed + .ed, .line, .line + .line { padding-left: 0; padding-right: 0; border-left: 0; border-right: 0; }
+  .ed.capm { padding: 22px; margin-top: 8px; }
+  .mentor { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+
+</head>
+<body>
+<main class="hero" id="hero">
+  <p class="bigname" id="bigname" aria-hidden="true">Umer</p>
+  <div class="beam" aria-hidden="true"></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+
+  <section class="copy">
+    <div class="eyebrow"><span>Project coordination</span><span>PMO</span><span>Vancouver, BC</span></div>
+    <h1><em>Umer</em> Akram</h1>
+    <p class="lede">I'm a CAPM-certified coordinator who keeps cross-functional work moving. Five years across <strong>digital financial services</strong> and Canadian retail, from Jira triage to partner launches.</p>
+  </section>
+
+  <section class="stage" aria-label="Portrait of Umer Akram that turns to follow your cursor">
+    <div class="halo" id="halo"></div>
+    <div class="arch">
+      <div class="portrait" id="portrait">
+        <div class="rig" id="rig">
+          <div class="breath" id="stack"></div>
+        </div>
+      </div>
+      <div class="hint" id="hint">Move your cursor</div>
+    </div>
+  </section>
+
+  <section class="creds-wrap" aria-label="Highlights">
+    <div class="creds">
+      <div class="cred"><b>500+</b><small>Issues closed monthly</small></div>
+      <div class="cred"><b>&minus;25%</b><small>Resolution time</small></div>
+      <div class="cred"><b>CAPM</b><small>PMI, valid to 2029</small></div>
+    </div>
+  </section>
+</main>
+
+<section class="impact" id="impact" aria-labelledby="impact-title">
+  <div class="sec-head">
+    <div class="eyebrow"><span>Impact</span><span>2020 to 2025</span></div>
+    <h2 id="impact-title">Results that kept <em>work moving</em></h2>
+    <p>Five years of coordinating fixes, launches and reporting across fintech and retail operations, measured the way the teams measured them.</p>
+  </div>
+
+  <div class="board">
+    <article class="stat">
+      <div class="fig"><span class="n" data-to="500">500</span><span class="unit">+</span></div>
+      <h3>Service issues closed every month</h3>
+      <p>Triage and escalation in Jira across Operations, Engineering, Product and Sales.</p>
+      <div class="src">JazzWorld &middot; Jira</div>
+    </article>
+    <article class="stat">
+      <div class="fig"><span class="approx">~</span><span class="n" data-to="25">25</span><span class="unit">%</span></div>
+      <h3>Faster average resolution time</h3>
+      <p>Clearer handoffs and follow-up between technical and business teams.</p>
+      <div class="src">JazzWorld &middot; Service operations</div>
+    </article>
+    <article class="stat">
+      <div class="fig"><span class="approx">~</span><span class="n" data-to="30000" data-comma="1">30,000</span></div>
+      <h3>Retailer accounts supported</h3>
+      <p>Mobile-wallet activity, cash availability and performance gaps monitored across 50+ franchises.</p>
+      <div class="src">JazzWorld &middot; Oracle</div>
+    </article>
+    <article class="stat">
+      <div class="fig"><span class="approx">~</span><span class="n" data-to="30">30</span><span class="unit">%</span></div>
+      <h3>Faster reporting turnaround</h3>
+      <p>Standardized Excel templates for daily, weekly and monthly KPI reports.</p>
+      <div class="src">JazzWorld &middot; Excel reporting</div>
+    </article>
+    <article class="stat">
+      <div class="fig"><span class="n" data-to="2000" data-comma="1">2,000</span><span class="unit">+</span></div>
+      <h3>Participants at training conventions</h3>
+      <p>Communications, logistics and follow-up for retailer conventions in 2021 and 2023.</p>
+      <div class="src">JazzWorld &middot; Events</div>
+    </article>
+    <article class="stat">
+      <div class="fig"><span class="approx">~</span><span class="n" data-to="90">90</span><span class="unit">%</span></div>
+      <h3>First-contact resolution, 4.7/5 CSAT</h3>
+      <p>Transfers, payments, cards and app issues solved over chat, email and social, within SLA.</p>
+      <div class="src">SadaPay &middot; Zendesk</div>
+    </article>
+  </div>
+  <p class="note"><span style="color: var(--accent)">~</span> marks an approximate figure, as recorded in my CV.</p>
+</section>
+
+<section class="exp" id="experience" aria-labelledby="exp-title">
+  <div class="sec-head">
+    <div class="eyebrow"><span>Experience</span><span>2020 to today</span></div>
+    <h2 id="exp-title">Career, planned <em>like a project</em></h2>
+    <p>Each role drawn to scale on a Gantt chart, with milestones marked. Select a bar to jump to its details.</p>
+  </div>
+
+  <div class="gantt-wrap" role="region" aria-label="Career Gantt chart, 2020 to 2026" tabindex="0">
+    <div class="gantt">
+      <div class="g-axis" aria-hidden="true"><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+
+      <div class="g-row" data-role="sa">
+        <div class="g-label"><b>The Salvation Army</b><small>Retail Operations</small></div>
+        <div class="g-track"><button type="button" class="g-bar live" style="--s:66; --e:82" aria-label="Retail Operations Associate, The Salvation Army, July 2025 to present"></button><div class="g-today"></div></div>
+      </div>
+      <div class="g-row" data-role="vcc" data-target="capstone">
+        <div class="g-label"><b><span class="long">Vancouver Community College</span><span class="short">VCC</span></b><small>Diploma and capstone</small></div>
+        <div class="g-track"><button type="button" class="g-bar soft" style="--s:60; --e:80" aria-label="Post-graduate diploma in Business and Project Management, January 2025 to August 2026"></button><span class="g-ms" style="--m:79"></span></div>
+      </div>
+      <div class="g-row" data-role="jazz">
+        <div class="g-label"><b>JazzWorld</b><small>Digital Financial Services</small></div>
+        <div class="g-track"><button type="button" class="g-bar" style="--s:16; --e:61" aria-label="Digital Financial Services Executive, JazzWorld, May 2021 to January 2025"></button><span class="g-ms" style="--m:19"></span><span class="g-ms" style="--m:26"></span><span class="g-ms" style="--m:43"></span></div>
+      </div>
+      <div class="g-row" data-role="pf">
+        <div class="g-label"><b>Programmers Force</b><small>Business Development</small></div>
+        <div class="g-track"><button type="button" class="g-bar" style="--s:12; --e:16" aria-label="Business Development Executive, Programmers Force, January to April 2021"></button></div>
+      </div>
+      <div class="g-row" data-role="sada">
+        <div class="g-label"><b>SadaPay</b><small>CX and Marketing</small></div>
+        <div class="g-track"><button type="button" class="g-bar" style="--s:0; --e:13" aria-label="Customer Experience and Marketing Associate, SadaPay, January 2020 to January 2021"></button></div>
+      </div>
+
+      <div class="g-key"><span><i class="bar"></i>Role</span><span><i></i>Milestone: conventions 2021 and 2023, Divisional Champ Q1 2022, capstone A+ 2026</span></div>
+    </div>
+  </div>
+
+  <div class="roles">
+    <article class="role" id="role-sa">
+      <div class="role-when">Jul 2025 to present<small>Vancouver, BC &middot; Part-time</small></div>
+      <div>
+        <h3>Retail Operations Associate<span>The Salvation Army</span></h3>
+        <ul>
+          <li>Handle transactions, inventory, merchandising and store organization while keeping service and quality standards.</li>
+          <li>Work with the team to respond to customer needs and keep daily operations running smoothly.</li>
+          <li>Part of a community-focused store built on dignity, respect and compassion.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="role" id="role-jazz">
+      <div class="role-when">May 2021 to Jan 2025<small>Lahore, Pakistan &middot; 3 yrs 9 mos</small></div>
+      <div>
+        <h3>Digital Financial Services Executive<span>JazzWorld</span></h3>
+        <ul>
+          <li>Coordinated issue triage and escalation in Jira across Operations, Engineering, Product and Sales: <strong>500+ issues closed monthly</strong>, average resolution time down about 25%.</li>
+          <li>Ran onboarding for <strong>10+ franchise partners a year</strong>, aligning documentation, system readiness, training and cross-functional approvals for on-time launches.</li>
+          <li>Supported operations across 50+ franchises and about 30,000 retailer accounts, tracking mobile-wallet activity, cash availability and performance gaps.</li>
+          <li>Standardized Excel KPI reporting, cutting turnaround by about 30%, and used Oracle to spot trends, variances and service gaps.</li>
+          <li>Coordinated retailer training conventions in 2021 and 2023 for <strong>2,000+ participants</strong>.</li>
+        </ul>
+        <div class="award">Q1 2022 Divisional Champ award</div>
+      </div>
+    </article>
+    <article class="role" id="role-pf">
+      <div class="role-when">Jan 2021 to Apr 2021<small>Lahore, Pakistan</small></div>
+      <div>
+        <h3>Business Development Executive<span>Programmers Force</span></h3>
+        <ul>
+          <li>Kept records for <strong>75+ B2B accounts</strong> across international markets, tracking requirements, follow-ups and open actions.</li>
+          <li>Prepared 8 to 10 proposals and quotes a month with technical, product and marketing teams, improving turnaround by about 20%.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="role" id="role-sada">
+      <div class="role-when">Jan 2020 to Jan 2021<small>Lahore, Pakistan &middot; Founding team</small></div>
+      <div>
+        <h3>Customer Experience and Marketing Associate<span>SadaPay</span></h3>
+        <ul>
+          <li>As a founding team member, worked with IDEMIA on debit card development and Mastercard as card network and payment processor.</li>
+          <li>Resolved transfer, payment, card and app issues over chat, email and social: about <strong>90% first-contact resolution</strong> and <strong>4.7/5 CSAT</strong> within SLA in Zendesk.</li>
+          <li>Shared monthly ticket-trend insights with Product and Operations, helping cut repeat contacts by about 15%.</li>
+          <li>In a concurrent marketing role, coordinated 15 to 20 content deliverables a month at over 95% on time, and Mailchimp campaigns reaching 50,000+ recipients.</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="cap" id="capstone" aria-labelledby="cap-title">
+  <div class="cap-in">
+    <div class="cap-copy">
+      <div class="eyebrow"><span>Capstone project</span><span>2026</span><span>A+ grade</span></div>
+      <h2 id="cap-title">A cultural district, <em>planned end to end</em></h2>
+      <p>For my Vancouver Community College capstone, I built the full academic project plan for a proposed cultural district in Vancouver: from scope and schedule through risk, cost control and the handover to operations. It earned an A+.</p>
+      <div class="streams">
+        <div class="stream"><h3>Scope and schedule</h3><p>Nine work breakdown structure phases linking scope, dependencies, cost estimates and stage-gate approvals.</p></div>
+        <div class="stream"><h3>Cost and control</h3><p>Earned value measures and change controls defined to keep the CAD 38.2M plan on track.</p></div>
+        <div class="stream"><h3>Risk</h3><p>Responses planned for 100+ risks, each with mitigation and monitoring owners, including accessibility and safety needs.</p></div>
+        <div class="stream"><h3>Readiness and handover</h3><p>Maintenance, security, vendor coordination and staff training, with visitor-experience and service KPIs.</p></div>
+      </div>
+    </div>
+
+    <div class="desk">
+      <article class="charter" id="charter" aria-label="Project charter summary">
+        <header><span>Project charter</span><span>Academic plan</span></header>
+        <h3>Vancouver Mosaic Cultural District</h3>
+        <p class="sub">Capstone, Post-Graduate Diploma in Business and Project Management, VCC</p>
+        <dl class="facts">
+          <div><dt>Planned funding</dt><dd>38.2M<small>CAD</small></dd></div>
+          <div><dt>Schedule</dt><dd>38<small>months</small></dd></div>
+          <div><dt>WBS phases</dt><dd>9</dd></div>
+          <div><dt>Risks with responses</dt><dd>100+</dd></div>
+        </dl>
+        <p class="controls"><b>Controls:</b> stage-gate approvals, earned value, change control, stakeholder engagement.</p>
+        <div class="seal" aria-label="Grade A plus"><span><b>A+</b><small>Grade</small></span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="skills" aria-labelledby="skills-title">
+  <div class="sec-head">
+    <div class="eyebrow"><span>Skills</span><span>Tools</span></div>
+    <h2 id="skills-title">How I keep <em>work moving</em></h2>
+    <p>The coordination toolkit behind the numbers: tracking, reporting, planning and the follow-through between teams.</p>
+  </div>
+  <div class="skills">
+    <div class="skill"><h3>Service coordination</h3><p>Request tracking, issue triage, escalation follow-up, SLA monitoring and troubleshooting.</p></div>
+    <div class="skill"><h3>Project planning</h3><p>Schedules, milestones, dependencies, WBS and risk registers in Microsoft Project.</p></div>
+    <div class="skill"><h3>Excel and reporting</h3><p>KPI reports, reporting templates, transaction analysis, trend and variance analysis.</p></div>
+    <div class="skill"><h3>Partner coordination</h3><p>Onboarding, cross-functional approvals, system readiness and training logistics.</p></div>
+    <div class="skill"><h3>Operational systems</h3><p>Ticket and case documentation and onboarding records in Jira, Zendesk and Oracle.</p></div>
+    <div class="skill"><h3>Documentation</h3><p>Stakeholder updates and program reports in Word, PowerPoint and Outlook.</p></div>
+  </div>
+  <div class="tools" aria-label="Tools">
+    <span>Jira</span><span>Zendesk</span><span>Oracle</span><span>Microsoft Project</span><span>Excel</span><span>PowerPoint</span><span>Word</span><span>Outlook</span><span>Mailchimp</span><span>Mixpanel</span>
+  </div>
+</section>
+
+<section class="band" id="education" aria-labelledby="edu-title">
+  <div class="sec-head">
+    <div class="eyebrow"><span>Certification</span><span>Education</span></div>
+    <h2 id="edu-title">Trained in the <em>method</em></h2>
+    <p>Formal project management training on top of hands-on operations experience.</p>
+  </div>
+  <div class="creds-grid">
+    <article class="ed capm">
+      <div class="when">Valid through Mar 2029</div>
+      <h3>Certified Associate in Project Management (CAPM)</h3>
+      <p>Project Management Institute</p>
+    </article>
+    <article class="ed">
+      <div class="when">Jan 2025 to Aug 2026</div>
+      <h3>Post-Graduate Diploma, Business and Project Management</h3>
+      <p>Vancouver Community College, Vancouver, BC</p>
+      <div class="big">4.03<small> / 4.33 GPA</small></div>
+    </article>
+    <article class="ed">
+      <div class="when">2014 to 2018</div>
+      <h3>Bachelor of Science in Economics</h3>
+      <p>National University of Sciences and Technology, Islamabad</p>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="mentoring" aria-labelledby="mentor-title">
+  <div class="sec-head">
+    <div class="eyebrow"><span>Volunteer</span><span>Sep 2025 to May 2026</span></div>
+    <h2 id="mentor-title">International Student <em>Peer Mentor</em></h2>
+    <p>Vancouver Community College. Recognized by VCC for leadership, mentorship and volunteer contribution.</p>
+  </div>
+  <div class="mentor">
+    <div class="mentor-figs">
+      <div><b>30+</b><small>Students mentored</small></div>
+      <div><b>~10</b><small>Countries</small></div>
+      <div><b>2</b><small>Terms</small></div>
+      <div><b>2&times;</b><small>Check-ins per term</small></div>
+    </div>
+    <ul>
+      <li>Welcomed mentees at orientation and kept in regular contact throughout the program.</li>
+      <li>Ran individual progress check-ins twice a term, offering academic and general guidance, and organized outings and social activities to build connections.</li>
+      <li>Liaised with VCC's International Education office each term on mentee progress and program updates.</li>
+      <li>Wrote end-of-term reports on every mentee and activity, giving the office one consolidated program record.</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact-in">
+    <div class="eyebrow"><span>Contact</span><span>Vancouver, BC</span></div>
+    <h2 id="contact-title">Let's keep your <em>projects moving</em></h2>
+    <div class="lines">
+      <div class="line"><small>Email</small><span class="val" id="v-email">umerakram.work@gmail.com</span><button type="button" class="copy-btn" data-copy="v-email">Copy email</button></div>
+      <div class="line"><small>Phone</small><span class="val" id="v-phone">(604) 906-4601</span><button type="button" class="copy-btn" data-copy="v-phone">Copy number</button></div>
+      <div class="line"><small>LinkedIn</small><a class="val" href="https://www.linkedin.com/in/umerakram-pm/" target="_blank" rel="noopener">linkedin.com/in/umerakram-pm</a></div>
+    </div>
+    <a class="cv" href="Umer_Akram_CV.pdf" target="_blank" rel="noopener">Download my CV <span>PDF</span></a>
+    <div class="foot"><span>Umer Akram &middot; Project coordination &middot; PMO</span><span>CAPM, Project Management Institute</span></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const FRAMES = {
+    "-1,-1": "1_up-left", "0,-1": "2_up", "1,-1": "3_up-right",
+    "-1,0": "4_left", "0,0": "0_center", "1,0": "5_right",
+    "-1,1": "6_down-left", "0,1": "7_down", "1,1": "8_down-right"
+  };
+  const BLINKS = { "0,0": "0_center_blink", "-1,0": "4_left_blink", "1,0": "5_right_blink" };
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const stack = document.getElementById("stack");
+  const portrait = document.getElementById("portrait");
+  const halo = document.getElementById("halo");
+  const hint = document.getElementById("hint");
+  const bigname = document.getElementById("bigname");
+  const hero = document.getElementById("hero");
+  if (matchMedia("(hover: none)").matches) hint.textContent = "Tap or drag";
+
+
+  const els = {};
+  const add = (name, alt) => {
+    const img = new Image();
+    img.src = name + ".webp";
+    img.className = "f";
+    img.alt = alt || "";
+    img.decoding = "async";
+    img.draggable = false;
+    stack.appendChild(img);
+    els[name] = img;
+    return img;
+  };
+  Object.values(FRAMES).forEach(n => add(n, n === "0_center" ? "Umer Akram" : ""));
+  Object.values(BLINKS).forEach(n => add(n).classList.add("blink"));
+
+  let z = 1, key = "0,0", blinking = false, lastSwitch = 0, lastBlink = performance.now();
+  const show = (k) => {
+    const img = els[FRAMES[k]];
+    img.style.zIndex = ++z;
+    img.classList.add("on");
+    key = k;
+    lastSwitch = performance.now();
+    setTimeout(() => {
+      Object.entries(FRAMES).forEach(([kk, n]) => { if (kk !== key) els[n].classList.remove("on"); });
+    }, 460);
+  };
+  els["0_center"].classList.add("on");
+
+  // where the eyes are, as a share of the portrait box
+  const FACE_X = 0.5, FACE_Y = 0.38;
+  let col = 0, row = 0, tx = 0, ty = 0, cx = 0, cy = 0, lastMove = performance.now(), idleGlance = 0;
+
+  // the head moves one pose at a time and rests on each, like a real turn (left to right passes through centre)
+  const STEP_MS = 340;
+  let want = "0,0";
+  const stepToward = () => {
+    if (blinking || want === key || performance.now() - lastSwitch < STEP_MS) return;
+    const [kc, kr] = key.split(",").map(Number);
+    const [wc, wr] = want.split(",").map(Number);
+    show(`${kc + Math.sign(wc - kc)},${kr + Math.sign(wr - kr)}`);
+  };
+  setInterval(stepToward, 60);
+
+  const pick = (v, cur, t, hyst) => {
+    if (cur === 0) return v < -t ? -1 : v > t ? 1 : 0;
+    if (cur === -1) return v < -t + hyst ? -1 : v > t ? 1 : 0;
+    return v > t - hyst ? 1 : v < -t ? -1 : 0;
+  };
+
+  const aim = (px, py) => {
+    const r = portrait.getBoundingClientRect();
+    const fx = r.left + r.width * FACE_X, fy = r.top + r.height * FACE_Y;
+    const dx = (px - fx) / Math.max(innerWidth, 1);
+    const dy = (py - fy) / Math.max(innerHeight, 1);
+    col = pick(dx, col, 0.1, 0.04);
+    row = pick(dy, row, 0.14, 0.05);
+    tx = Math.max(-1, Math.min(1, dx * 2.2));
+    ty = Math.max(-1, Math.min(1, dy * 2.2));
+    want = col + "," + row;
+  };
+
+  const onMove = (e) => {
+    lastMove = performance.now();
+    hint.classList.add("gone");
+    aim(e.clientX, e.clientY);
+  };
+  addEventListener("pointermove", onMove, { passive: true });
+  addEventListener("pointerdown", onMove, { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => { lastMove = 0; });
+
+  // when the visitor stops moving, he turns back to look at them
+  setInterval(() => {
+    if (performance.now() - lastMove > 2800 && !idleGlance && want !== "0,0") {
+      col = row = 0; tx = ty = 0; want = "0,0";
+    }
+  }, 250);
+
+  // the body stays planted; only the warm light behind him drifts a little with the cursor
+  const tick = () => {
+    cx += (tx - cx) * 0.045; cy += (ty - cy) * 0.045;
+    if (!reduced) {
+      halo.style.setProperty("--hx", `${-cx * 10}px`);
+      bigname.style.setProperty("--px", `${-cx * 26}px`);
+      bigname.style.setProperty("--py", `${-cy * 10}px`);
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+
+
+  // gold dust in three depths: far motes are small and slow, near ones larger; all shift with the cursor
+  // by depth (parallax) and drift aside where the cursor passes
+  const canvas = document.getElementById("dust");
+  const ctx = canvas.getContext("2d");
+  let W = 0, H = 0, dpr = 1, motes = [], mouse = { x: -9999, y: -9999 }, rgb = "";
+  const resize = () => {
+    const r = hero.getBoundingClientRect();
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    W = r.width; H = r.height;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(110, W * H / 12000));
+    motes = Array.from({ length: n }, () => {
+      const z = 0.25 + Math.random() * 0.75;
+      return { x: Math.random() * W, y: Math.random() * H, z, r: 0.6 + z * 2.2, vy: -(0.08 + z * 0.28), ph: Math.random() * 6.28, ox: 0, oy: 0 };
+    });
+  };
+  resize();
+  addEventListener("resize", resize);
+  addEventListener("pointermove", (e) => { const r = hero.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; }, { passive: true });
+  const readRgb = () => { rgb = getComputedStyle(document.documentElement).getPropertyValue("--dust").trim(); };
+  readRgb();
+  const drawDust = (t) => {
+    ctx.clearRect(0, 0, W, H);
+    for (const m of motes) {
+      if (!reduced) {
+        m.y += m.vy; m.x += Math.sin(t / 2200 + m.ph) * 0.12 * m.z;
+        if (m.y < -10) { m.y = H + 10; m.x = Math.random() * W; }
+        const dx = m.x + m.ox - mouse.x, dy = m.y + m.oy - mouse.y, d2 = dx * dx + dy * dy;
+        if (d2 < 140 * 140) { const d = Math.sqrt(d2) || 1, f = (1 - d / 140) * 1.6 * m.z; m.ox += dx / d * f; m.oy += dy / d * f; }
+        m.ox *= 0.96; m.oy *= 0.96;
+      }
+      const x = m.x + m.ox - cx * 40 * m.z, y = m.y + m.oy - cy * 24 * m.z;
+      const a = (0.18 + 0.55 * m.z) * (0.7 + 0.3 * Math.sin(t / 900 + m.ph));
+      const g = ctx.createRadialGradient(x, y, 0, x, y, m.r * 3);
+      g.addColorStop(0, `rgba(${rgb}, ${a})`);
+      g.addColorStop(1, `rgba(${rgb}, 0)`);
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(x, y, m.r * 3, 0, 6.283); ctx.fill();
+    }
+    requestAnimationFrame(drawDust);
+  };
+  requestAnimationFrame(drawDust);
+
+  // natural blinking: one blink at a time, random gaps of 3.5 to 7 s, only while the head is resting
+  // on a pose that has a real closed-eye frame
+  function blink() {
+    const b = BLINKS[key];
+    const now = performance.now();
+    if (!b || blinking || want !== key || now - lastSwitch < 700 || now - lastBlink < 3000) return;
+    blinking = true;
+    lastBlink = now;
+    const img = els[b];
+    img.style.zIndex = z + 10;
+    img.classList.add("on");
+    setTimeout(() => {
+      img.classList.remove("on");
+      setTimeout(() => { blinking = false; }, 120);
+    }, 130);
+  }
+  const scheduleBlink = () => {
+    setTimeout(() => { blink(); scheduleBlink(); }, 3500 + Math.random() * 3500);
+  };
+  scheduleBlink();
+
+  // on touch screens, when nobody is touching, he glances around now and then
+  if (matchMedia("(hover: none)").matches && !reduced) {
+    const glance = () => {
+      if (performance.now() - lastMove > 4000 && !blinking) {
+        const opts = ["-1,0", "1,0", "-1,-1", "1,-1", "0,1"];
+        const k = opts[Math.floor(Math.random() * opts.length)];
+        idleGlance = 1;
+        const [c, r] = k.split(",").map(Number);
+        tx = c * 0.5; ty = r * 0.4;
+        want = k;
+        setTimeout(() => { tx = ty = 0; want = "0,0"; idleGlance = 0; }, 1800);
+      }
+      setTimeout(glance, 4500 + Math.random() * 3500);
+    };
+    setTimeout(glance, 3500);
+  }
+
+
+  // Gantt: a bar highlights its role notes and scrolls to them; the VCC bar jumps to the capstone
+  document.querySelectorAll(".g-row").forEach(row => {
+    const id = row.dataset.target || "role-" + row.dataset.role, card = document.getElementById(id), bar = row.querySelector(".g-bar");
+    const on = (v) => { row.classList.toggle("on", v); if (card) card.classList.toggle("on", v); };
+    bar.addEventListener("pointerenter", () => on(true));
+    bar.addEventListener("pointerleave", () => on(false));
+    bar.addEventListener("focus", () => on(true));
+    bar.addEventListener("blur", () => on(false));
+    bar.addEventListener("click", () => {
+      if (!card) return;
+      card.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+      card.classList.add("on"); setTimeout(() => card.classList.remove("on"), 1600);
+    });
+    if (card) {
+      card.addEventListener("pointerenter", () => row.classList.add("on"));
+      card.addEventListener("pointerleave", () => row.classList.remove("on"));
+    }
+  });
+
+
+  // the charter sheet leans toward the cursor like paper on a desk (desktop only)
+  const charter = document.getElementById("charter");
+  if (!reduced && matchMedia("(hover: hover)").matches && innerWidth > 900) {
+    const desk = charter.parentElement;
+    desk.addEventListener("pointermove", (e) => {
+      const r = desk.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      charter.style.setProperty("--ry", `${x * 12}deg`);
+      charter.style.setProperty("--rx", `${-y * 9}deg`);
+    });
+    desk.addEventListener("pointerleave", () => { charter.style.removeProperty("--ry"); charter.style.removeProperty("--rx"); });
+  }
+
+
+  // copy buttons for email and phone (mail and phone links do not open reliably everywhere)
+  document.querySelectorAll(".copy-btn").forEach(btn => {
+    const label = btn.textContent;
+    btn.addEventListener("click", () => {
+      const el = document.getElementById(btn.dataset.copy), text = el.textContent.trim();
+      const done = () => { btn.textContent = "Copied"; setTimeout(() => { btn.textContent = label; }, 1600); };
+      const select = () => { const r = document.createRange(); r.selectNodeContents(el); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); btn.textContent = "Selected, press copy"; setTimeout(() => { btn.textContent = label; }, 2200); };
+      try { navigator.clipboard.writeText(text).then(done, select); } catch (e) { select(); }
+    });
+  });
+
+  // impact figures lean toward the cursor (desktop only)
+  if (!reduced && matchMedia("(hover: hover)").matches) {
+    document.querySelectorAll(".stat").forEach(st => {
+      const fig = st.querySelector(".fig");
+      st.addEventListener("pointermove", (e) => {
+        const r = st.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        fig.style.setProperty("--ry", `${x * 14}deg`);
+        fig.style.setProperty("--rx", `${-y * 10}deg`);
+      });
+      st.addEventListener("pointerleave", () => { fig.style.setProperty("--ry", "0deg"); fig.style.setProperty("--rx", "0deg"); });
+    });
+  }
+
+  // impact figures count up once when the board scrolls into view; they rest on their real values otherwise
+  const nums = document.querySelectorAll(".impact .n");
+  if (!reduced && "IntersectionObserver" in window) {
+    const fmt = (v, comma) => comma ? Math.round(v).toLocaleString("en-CA") : String(Math.round(v));
+    const run = (el) => {
+      const to = +el.dataset.to, comma = !!el.dataset.comma, t0 = performance.now(), dur = 1500;
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(to * e, comma);
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) { run(en.target); io.unobserve(en.target); } });
+    }, { threshold: 0.6 });
+    nums.forEach(n => io.observe(n));
+  }
+})();
+</script>
+</body>
+</html>
