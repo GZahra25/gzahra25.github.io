@@ -1,6 +1,6 @@
 /* Today planner - keeps a saved copy on the device so the Home Screen / Dock icon opens with no internet.
    His tasks are NOT here; they stay in the app's own storage on his device. */
-var CACHE = 'today-v3';
+var CACHE = 'today-v4';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {

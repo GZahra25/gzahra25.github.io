@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Today">
-<meta name="theme-color" content="#FAF8F4">
+<meta name="theme-color" content="#F6F9FD">
 <meta name="format-detection" content="telephone=no">
 <title>Today</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -15,8 +15,8 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <style>
 :root{
-  --bg:#FAF8F4; --card:#FFFFFF; --text:#2B2B2B; --muted:#77736D; --line:#ECE8E1;
-  --accent:#5A6B48;
+  --bg:#F6F9FD; --card:#FFFFFF; --text:#2B2F36; --muted:#6F7A88; --line:#E1E9F3;
+  --accent:#6A9BD8; --accent-text:#4A7FC0;
   --font:-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;
@@ -39,22 +39,22 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .nav .arrow{font-size:18px;line-height:1;min-width:36px}
 .views{display:flex;gap:18px;margin:14px 0 22px;font-size:15px}
 .views button{color:var(--muted);padding:2px 0;border-bottom:2px solid transparent}
-.views button[aria-pressed="true"]{color:var(--accent);font-weight:600;border-bottom-color:var(--accent)}
-.ttl h1.week{font-size:26px;padding-top:4px}
-@media (max-width:420px){.ttl h1{font-size:30px}.ttl h1.week{font-size:21px}}
+.views button[aria-pressed="true"]{color:var(--accent-text);font-weight:600;border-bottom-color:var(--accent)}
+.ttl h1.v-week{font-size:26px;padding-top:4px}
+@media (max-width:420px){.ttl h1{font-size:30px}.ttl h1.v-week{font-size:21px}}
 
 /* day list (to-do) */
 .list{border-top:1px solid var(--line)}
 .donelist{border-top:0}
 .task{display:flex;align-items:center;gap:12px;padding:16px 2px;border-bottom:1px solid var(--line)}
 .task .main{flex:1;display:flex;align-items:flex-start;gap:14px;text-align:left;min-width:0}
-.check{flex:none;width:24px;height:24px;border:1.5px solid #BDB7AE;border-radius:50%;margin-top:2px;
+.check{flex:none;width:24px;height:24px;border:1.5px solid #B5C2D3;border-radius:50%;margin-top:2px;
   display:flex;align-items:center;justify-content:center;font-size:15px;color:#fff}
 .task.done .check{background:var(--accent);border-color:var(--accent)}
 .when{display:block;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .what{display:block;font-size:19px;overflow-wrap:anywhere}
 .donehead{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.task.done .what,.task.done .when{text-decoration:line-through;color:#AAA59E}
+.task.done .what,.task.done .when{text-decoration:line-through;color:#A3ADBA}
 .acts{flex:none;display:flex;gap:4px}
 .acts button{font-size:14px;color:var(--muted);padding:6px 8px;border-radius:6px}
 .acts button:hover{background:var(--bg)}
@@ -64,11 +64,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .week{border-top:1px solid var(--line)}
 .week .day{display:block;width:100%;text-align:left;padding:14px 2px;border-bottom:1px solid var(--line)}
 .week .dhead{font-weight:600;font-size:15px;margin-bottom:4px}
-.week .day.today .dhead{color:var(--accent)}
+.week .day.today .dhead{color:var(--accent-text)}
 .week .wt{display:flex;gap:10px;font-size:15px;padding:3px 0}
 .week .wt .t{flex:none;width:168px;white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
-.week .wt.done span:last-child{text-decoration:line-through;color:#AAA59E}
-.week .none{font-size:14px;color:#AAA59E}
+.week .wt.done span:last-child{text-decoration:line-through;color:#A3ADBA}
+.week .none{font-size:14px;color:#A3ADBA}
 
 /* month */
 .month{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}
@@ -76,11 +76,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .grid .wd{font-size:12px;color:var(--muted);text-align:center;padding:4px 0 8px;font-weight:500}
 .grid .cell{height:56px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
   padding-top:8px;border-radius:8px;font-size:16px;font-variant-numeric:tabular-nums}
-.grid .cell.out{color:#C9C4BC}
-.grid .cell.today .n{color:var(--accent);font-weight:700}
+.grid .cell.out{color:#C3CEDB}
+.grid .cell.today .n{color:var(--accent-text);font-weight:700}
 .grid .cell.sel .n{border-bottom:2px solid var(--accent)}
-.grid .dot{width:6px;height:6px;border-radius:50%;background:var(--text);margin-top:6px}
-.grid .cell.out .dot{background:#C9C4BC}
+.grid .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:6px}
+.grid .cell.out .dot{background:#C3CEDB}
 
 /* + Task button */
 .add{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(env(safe-area-inset-bottom) + 22px);
@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (min-width:900px){.add{right:calc(50% - 340px)}}
 
 /* form */
-.sheet{position:fixed;inset:0;background:rgba(43,43,43,.35);display:none;align-items:center;justify-content:center;padding:16px}
+.sheet{position:fixed;inset:0;background:rgba(40,52,70,.30);display:none;align-items:center;justify-content:center;padding:16px}
 .sheet.open{display:flex}
 .form{background:var(--card);border-radius:14px;width:100%;max-width:440px;padding:20px}
 .form h2{margin:0 0 14px;font-size:19px;font-weight:600}
@@ -107,9 +107,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .hm{display:flex;align-items:center;gap:8px}
 .hm input{width:84px;text-align:center}
 .hm span{color:var(--muted);font-size:15px}
-.took{color:var(--accent)}
+.took{color:var(--accent-text)}
 .nw{white-space:nowrap}
-.tookline{display:block;font-size:14px;color:var(--accent);margin-top:2px;font-weight:500}
+.tookline{display:block;font-size:14px;color:var(--accent-text);margin-top:2px;font-weight:500}
 </style>
 </head>
 <body>
@@ -155,22 +155,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     </div>
   </form>
 </div>
-
-<div class="sheet" id="doneSheet">
-  <form class="form" id="doneForm" novalidate>
-    <h2>How long did it take?</h2>
-    <div class="dur" id="doneWhat"></div>
-    <label for="dH">Time it took</label>
-    <div class="hm"><input id="dH" type="number" inputmode="numeric" min="0" max="23" aria-label="Hours it took"><span>hr</span>
-      <input id="dM" type="number" inputmode="numeric" min="0" max="59" aria-label="Minutes it took"><span>min</span></div>
-    <div class="err" id="dErr"></div>
-    <div class="btns">
-      <button type="button" class="cancel" id="dSkip">Skip</button>
-      <button type="submit" class="save">Save</button>
-    </div>
-  </form>
-</div>
-
 <script>
 (function(){
 'use strict';
@@ -213,8 +197,7 @@ function render(){
   if(view==='day'){
     var isT=sel===todayKey(), list=dayTasks(sel), open=list.filter(function(t){return !t.done;}), done=list.filter(function(t){return t.done;});
     title=isT?'Today':fmt(d,{weekday:'long'});
-    sub=(isT?fmt(d,{weekday:'long',month:'long',day:'numeric'}):fmt(d,{month:'long',day:'numeric',year:'numeric'}))+
-      (list.length?' \u00b7 '+done.length+' of '+list.length+' done':'')+(tookTotal(list)?' \u00b7 '+dur(tookTotal(list))+' worked':'');
+    sub=(isT?fmt(d,{weekday:'long',month:'long',day:'numeric'}):fmt(d,{month:'long',day:'numeric',year:'numeric'}))+(list.length?' \u00b7 '+done.length+'/'+list.length:'');
     var row=function(t){
       return '<div class="task'+(t.done?' done':'')+'" data-id="'+t.id+'">'+
         '<button type="button" class="main" data-act="toggle" aria-label="'+(t.done?'Mark not done':'Mark done')+'">'+
@@ -230,7 +213,7 @@ function render(){
     sub='Week of '+fmt(a,{month:'long',day:'numeric',year:'numeric'});
     h='<div class="week">';
     for(var i=0;i<7;i++){var k=addDays(ws,i),lst=dayTasks(k);
-      h+='<button type="button" class="day'+(k===todayKey()?' today':'')+'" data-day="'+k+'"><div class="dhead">'+fmt(parse(k),{weekday:'long',month:'short',day:'numeric'})+(tookTotal(lst)?' <span class="took">\u00b7 '+dur(tookTotal(lst))+' worked</span>':'')+'</div>'+
+      h+='<button type="button" class="day'+(k===todayKey()?' today':'')+'" data-day="'+k+'"><div class="dhead">'+fmt(parse(k),{weekday:'long',month:'short',day:'numeric'})+'</div>'+
         (lst.length?lst.map(function(t){return '<div class="wt'+(t.done?' done':'')+'"><span class="t">'+slot(t)+'</span><span>'+esc(t.text)+'</span></div>';}).join(''):'<div class="none">No tasks</div>')+'</button>';}
     h+='</div>';
   } else {
@@ -245,7 +228,7 @@ function render(){
         '" data-day="'+c+'" aria-label="'+fmt(cd,{weekday:'long',month:'long',day:'numeric'})+(has[c]?', has tasks':'')+'"><span class="n">'+cd.getDate()+'</span>'+(has[c]?'<span class="dot"></span>':'')+'</button>';}
     h+='</div></div>';
   }
-  $('title').textContent=title; $('title').className=view; $('sub').textContent=sub;
+  $('title').textContent=title; $('title').className='v-'+view; $('sub').textContent=sub;
   $('body').innerHTML=h;
 }
 
@@ -262,7 +245,7 @@ $('body').addEventListener('click',function(e){
   if(dayBtn){sel=dayBtn.dataset.day;setView('day');return;}
   var b=e.target.closest('[data-act]'); if(!b) return;
   var t=find(b.closest('.task').dataset.id); if(!t) return;
-  if(b.dataset.act==='toggle'){ if(t.done){t.done=false;save();render();} else openDone(t); }
+  if(b.dataset.act==='toggle'){t.done=!t.done;save();render();}
   else if(b.dataset.act==='edit'){openForm(t);}
   else if(b.dataset.act==='delete'){if(window.confirm('Delete "'+t.text+'"?')){tasks=tasks.filter(function(x){return x.id!==t.id;});save();render();}}
 });
@@ -286,20 +269,12 @@ $('add').onclick=function(){openForm(null);};
 $('cancel').onclick=closeForm;
 $('sheet').addEventListener('click',function(e){if(e.target===this) closeForm();});
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;
-  if($('sheet').classList.contains('open')) closeForm(); if($('doneSheet').classList.contains('open')) closeDone();});
+  if($('sheet').classList.contains('open')) closeForm();});
 function showDur(){var s=$('fStart').value,e=$('fEnd').value,m=s&&e?mins(s,e):0;
   $('dur').innerHTML=m>0?'Planned time: <b>'+dur(m)+'</b>':'';}
 $('fStart').addEventListener('input',showDur);$('fEnd').addEventListener('input',showDur);
 $('fStart').addEventListener('change',showDur);$('fEnd').addEventListener('change',showDur);
-var doneTask=null;
-function openDone(t){doneTask=t;$('doneWhat').innerHTML=esc(t.text)+' \u00b7 planned <b>'+dur(mins(t.start,t.end))+'</b>';
-  setHM('dH','dM',t.took!=null?t.took:mins(t.start,t.end));$('dErr').textContent='';$('doneSheet').classList.add('open');}
-function closeDone(){$('doneSheet').classList.remove('open');doneTask=null;}
-function finishDone(took){if(!doneTask)return;doneTask.done=true;if(took!==undefined)doneTask.took=took;save();closeDone();render();}
-$('dSkip').onclick=function(){finishDone();};
-$('doneSheet').addEventListener('click',function(e){if(e.target===this) closeDone();});
-$('doneForm').addEventListener('submit',function(e){e.preventDefault();var v=readHM('dH','dM');
-  if(v!==v){$('dErr').textContent='Please enter hours (0-23) and minutes (0-59).';return;}finishDone(v);});
+
 $('form').addEventListener('submit',function(e){
   e.preventDefault();
   var text=$('fText').value.trim(), date=$('fDate').value, s=$('fStart').value, en=$('fEnd').value;
