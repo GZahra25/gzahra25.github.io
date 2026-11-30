@@ -47,7 +47,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .list{border-top:1px solid var(--line)}
 .donelist{border-top:0}
 .task{display:flex;align-items:center;gap:12px;padding:16px 2px;border-bottom:1px solid var(--line)}
-.task .main{flex:1;display:flex;align-items:flex-start;gap:14px;text-align:left;min-width:0}
+.tick{flex:none;align-self:flex-start;padding:10px;margin:-8px -4px -10px -10px}
+.task .main{flex:1;display:block;text-align:left;min-width:0}
 .check{flex:none;width:24px;height:24px;border:1.5px solid #B5C2D3;border-radius:50%;margin-top:2px;
   display:flex;align-items:center;justify-content:center;font-size:15px;color:#fff}
 .task.done .check{background:var(--accent);border-color:var(--accent)}
@@ -55,9 +56,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .what{display:block;font-size:19px;overflow-wrap:anywhere}
 .donehead{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .task.done .what,.task.done .when{text-decoration:line-through;color:#A3ADBA}
-.acts{flex:none;display:flex;gap:4px}
-.acts button{font-size:14px;color:var(--muted);padding:6px 8px;border-radius:6px}
-.acts button:hover{background:var(--bg)}
+.bin{flex:none;color:#9AA6B5;padding:8px;margin-right:-6px;border-radius:8px;display:flex}
+.bin:hover{color:#B4483A;background:#FBEFED}
 .empty{padding:28px 2px;color:var(--muted)}
 
 /* week */
@@ -190,6 +190,7 @@ function dayTasks(k){return tasks.filter(function(t){return t.date===k;})
 function find(id){for(var i=0;i<tasks.length;i++) if(tasks[i].id===id) return tasks[i];return null;}
 
 var $=function(id){return document.getElementById(id);};
+var BIN='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M9 7V4.5h6V7"/><path d="M6 7l1 13h10l1-13"/><path d="M10 11v6M14 11v6"/></svg>';
 
 function render(){
   document.querySelectorAll('.views button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.view===view?'true':'false');});
@@ -200,10 +201,11 @@ function render(){
     sub=(isT?fmt(d,{weekday:'long',month:'long',day:'numeric'}):fmt(d,{month:'long',day:'numeric',year:'numeric'}))+(list.length?' \u00b7 '+done.length+'/'+list.length:'');
     var row=function(t){
       return '<div class="task'+(t.done?' done':'')+'" data-id="'+t.id+'">'+
-        '<button type="button" class="main" data-act="toggle" aria-label="'+(t.done?'Mark not done':'Mark done')+'">'+
-        '<span class="check">'+(t.done?'\u2713':'')+'</span>'+
-        '<span><span class="when">'+info(t)+'</span><span class="what">'+esc(t.text)+'</span>'+tookLine(t)+'</span></button>'+
-        '<span class="acts"><button type="button" data-act="edit">Edit</button><button type="button" data-act="delete">Delete</button></span></div>';};
+        '<button type="button" class="tick" data-act="toggle" aria-label="'+(t.done?'Mark not done':'Mark done')+'">'+
+        '<span class="check">'+(t.done?'\u2713':'')+'</span></button>'+
+        '<button type="button" class="main" data-act="edit" aria-label="Edit task: '+esc(t.text)+'">'+
+        '<span class="when">'+info(t)+'</span><span class="what">'+esc(t.text)+'</span>'+tookLine(t)+'</button>'+
+        '<button type="button" class="bin" data-act="delete" aria-label="Delete task: '+esc(t.text)+'" title="Delete">'+BIN+'</button></div>';};
     h=list.length? (open.length?'<div class="list">'+open.map(row).join('')+'</div>':'<div class="empty">All done for this day.</div>')+
       (done.length?'<div class="donehead">Done</div><div class="list donelist">'+done.map(row).join('')+'</div>':'')
       :'<div class="empty">No tasks yet. Tap + Task to add one.</div>';
